@@ -1,0 +1,2 @@
+# Tradebull-Repo
+Intership repo
